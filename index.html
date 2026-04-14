@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Street Coffee — Artisan Roasts</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" data-page="home">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">New Street <em>Coffee</em></span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"    class="nav-link active" data-page="home">Home</a></li>
+        <li><a href="#about"   class="nav-link"        data-page="about">About</a></li>
+        <li><a href="#menu"    class="nav-link"        data-page="menu">Menu</a></li>
+        <li><a href="#contact" class="nav-link"        data-page="contact">Contact</a></li>
+        <li><a href="#menu"    class="nav-cta"         data-page="menu">Order Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE: HOME ===== -->
+  <main id="home" class="page active">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1600&auto=format&fit=crop&q=80" alt="Coffee hero" class="hero-img" />
+        <div class="hero-overlay"></div>
+        <div class="hero-grain"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Est. 2018 · Single Origin · Hand Roasted</p>
+        <h1 class="hero-title">
+          Where Every Cup<br /><em>Tells a Story</em>
+        </h1>
+        <p class="hero-sub">Premium artisan coffee brewed slow, served with soul — right in the heart of New Street.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary" data-page="menu">View Our Menu</a>
+          <a href="#about" class="btn btn-ghost" data-page="about">Our Story</a>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats-bar">
+      <div class="stat-item"><strong>12+</strong><span>Origin Countries</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat-item"><strong>40+</strong><span>Blends & Roasts</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat-item"><strong>6yrs</strong><span>Crafting Excellence</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat-item"><strong>★ 4.9</strong><span>Avg. Rating</span></div>
+    </section>
+
+    <!-- Our Story Snippet -->
+    <section class="story-snippet">
+      <div class="container grid-2-col">
+        <div class="story-img-wrap">
+          <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800&auto=format&fit=crop&q=80" alt="Barista brewing coffee" class="story-img" />
+          <div class="story-img-badge">Since 2018</div>
+        </div>
+        <div class="story-text">
+          <p class="section-eyebrow">Our Story</p>
+          <h2 class="section-title">Rooted in Craft,<br /><em>Driven by Passion</em></h2>
+          <p class="body-text">What started as a small corner stall with a second-hand espresso machine has blossomed into New Street's most beloved coffee destination. We source single-origin beans from family farms across Ethiopia, Colombia, and Guatemala — building relationships, not just supply chains.</p>
+          <p class="body-text">Every roast is a labour of love. Every cup, a conversation starter.</p>
+          <a href="#about" class="btn btn-outline" data-page="about">Read Our Full Story →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Blends -->
+    <section class="featured">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Featured Blends</p>
+          <h2 class="section-title">This Season's <em>Favourites</em></h2>
+        </div>
+        <div class="featured-grid">
+          <article class="blend-card">
+            <div class="blend-img-wrap">
+              <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&auto=format&fit=crop&q=80" alt="Espresso shot" />
+              <span class="blend-tag">Espresso</span>
+            </div>
+            <div class="blend-info">
+              <h3>Dark Ember Espresso</h3>
+              <p>Bold chocolate and smoky caramel notes. A classic shot that punches with intensity.</p>
+              <div class="blend-footer">
+                <span class="blend-price">From ₹180</span>
+                <a href="#menu" class="blend-link" data-page="menu">Order →</a>
+              </div>
+            </div>
+          </article>
+          <article class="blend-card blend-card--featured">
+            <div class="blend-img-wrap">
+              <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&auto=format&fit=crop&q=80" alt="Signature latte" />
+              <span class="blend-tag blend-tag--gold">Signature</span>
+            </div>
+            <div class="blend-info">
+              <h3>Golden Hour Latte</h3>
+              <p>Silky oat milk, Ethiopian Yirgacheffe, and a touch of turmeric. Our bestseller — for good reason.</p>
+              <div class="blend-footer">
+                <span class="blend-price">From ₹280</span>
+                <a href="#menu" class="blend-link" data-page="menu">Order →</a>
+              </div>
+            </div>
+          </article>
+          <article class="blend-card">
+            <div class="blend-img-wrap">
+              <img src="https://images.unsplash.com/photo-1568649929103-28ffbefaca1e?w=600&auto=format&fit=crop&q=80" alt="Cold brew" />
+              <span class="blend-tag">Cold Brew</span>
+            </div>
+            <div class="blend-info">
+              <h3>Midnight Cold Brew</h3>
+              <p>Steeped for 20 hours. Low acidity, velvety texture, unforgettable depth. Serve over ice.</p>
+              <div class="blend-footer">
+                <span class="blend-price">From ₹220</span>
+                <a href="#menu" class="blend-link" data-page="menu">Order →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+      <div class="container">
+        <p class="section-eyebrow" style="text-align:center;">What People Say</p>
+        <h2 class="section-title" style="text-align:center;">Loved by the <em>Community</em></h2>
+        <div class="testi-grid">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>"The Golden Hour Latte is life-changing. I come here every single morning. The vibe, the staff, the coffee — all perfect."</p>
+            <div class="testi-author"><strong>Priya M.</strong> — Regular since 2020</div>
+          </div>
+          <div class="testi-card testi-card--dark">
+            <div class="testi-stars">★★★★★</div>
+            <p>"Best espresso I've had outside of Naples. Seriously. The Dark Ember is a masterclass in roasting."</p>
+            <div class="testi-author"><strong>Rohan K.</strong> — Coffee Blogger</div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p>"The space itself is so warm and inviting. I do all my remote work here. The pastries? Don't even get me started."</p>
+            <div class="testi-author"><strong>Anika S.</strong> — Architect</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== PAGE: ABOUT ===== -->
+  <main id="about" class="page">
+
+    <section class="page-hero page-hero--about">
+      <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=1600&auto=format&fit=crop&q=80" alt="Coffee roastery" />
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content">
+        <p class="hero-eyebrow">Who We Are</p>
+        <h1 class="hero-title">A Love Letter to <em>Great Coffee</em></h1>
+      </div>
+    </section>
+
+    <section class="about-intro">
+      <div class="container grid-2-col align-center">
+        <div class="about-text">
+          <p class="section-eyebrow">Our Foundation</p>
+          <h2 class="section-title">Born from a<br /><em>Single Cup</em></h2>
+          <p class="body-text">New Street Coffee was founded in 2018 by Arjun and Meera Sharma after a backpacking trip through Colombia changed their understanding of what coffee could truly be. They returned home determined to bring that experience to their city.</p>
+          <p class="body-text">Starting with a modest 300 sq ft space and a refurbished La Marzocco, they built a community — one cup at a time. Today, New Street Coffee spans two locations and serves over 600 cups daily, but the philosophy hasn't changed: <strong>quality over quantity, always.</strong></p>
+        </div>
+        <div class="about-img-stack">
+          <img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?w=600&auto=format&fit=crop&q=80" alt="Founders" class="about-img-main" />
+          <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?w=400&auto=format&fit=crop&q=80" alt="Coffee beans" class="about-img-secondary" />
+        </div>
+      </div>
+    </section>
+
+    <section class="values-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">What Drives Us</p>
+          <h2 class="section-title">Our Core <em>Values</em></h2>
+        </div>
+        <div class="values-grid">
+          <div class="value-card">
+            <div class="value-icon">🌱</div>
+            <h3>Ethical Sourcing</h3>
+            <p>We partner directly with 14 family-run farms across 6 countries, ensuring fair wages and sustainable practices at every step.</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">🔥</div>
+            <h3>Artisan Roasting</h3>
+            <p>Our head roaster Vikram brings 12 years of expertise to every batch — roasted in-house every Tuesday and Friday.</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">🤝</div>
+            <h3>Community First</h3>
+            <p>10% of our monthly profits go back to local schools and urban greening projects in our neighbourhood.</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">♻️</div>
+            <h3>Sustainability</h3>
+            <p>Zero single-use plastics. Compostable packaging. Solar-heated water. We mean it when we say we care about the planet.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="team-section">
+      <div class="container">
+        <p class="section-eyebrow" style="text-align:center;">The Faces Behind the Cup</p>
+        <h2 class="section-title" style="text-align:center;">Meet Our <em>Team</em></h2>
+        <div class="team-grid">
+          <div class="team-card">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&auto=format&fit=crop&q=80" alt="Arjun Sharma" />
+            <h4>Arjun Sharma</h4>
+            <span>Co-Founder & Head of Sourcing</span>
+          </div>
+          <div class="team-card">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&auto=format&fit=crop&q=80" alt="Meera Sharma" />
+            <h4>Meera Sharma</h4>
+            <span>Co-Founder & Creative Director</span>
+          </div>
+          <div class="team-card">
+            <img src="https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=400&auto=format&fit=crop&q=80" alt="Vikram Nair" />
+            <h4>Vikram Nair</h4>
+            <span>Master Roaster</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== PAGE: MENU ===== -->
+  <main id="menu" class="page">
+
+    <section class="page-hero page-hero--menu">
+      <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1600&auto=format&fit=crop&q=80" alt="Menu hero" />
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content">
+        <p class="hero-eyebrow">Crafted with Care</p>
+        <h1 class="hero-title">Our <em>Menu</em></h1>
+      </div>
+    </section>
+
+    <section class="menu-section">
+      <div class="container">
+
+        <!-- Category Tabs -->
+        <div class="menu-tabs">
+          <button class="tab-btn active" data-tab="espresso">Espresso</button>
+          <button class="tab-btn" data-tab="brews">Brews</button>
+          <button class="tab-btn" data-tab="pastries">Pastries</button>
+          <button class="tab-btn" data-tab="cold">Cold Drinks</button>
+        </div>
+
+        <!-- Espresso -->
+        <div class="menu-category active" id="tab-espresso">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=400&auto=format&fit=crop&q=80" alt="Espresso" />
+              <div class="menu-item-info">
+                <div class="menu-item-header">
+                  <h4>Classic Espresso</h4><span class="price">₹150</span>
+                </div>
+                <p>A short, intense shot of pure coffee perfection. Rich, bold, and complex.</p>
+                <div class="item-tags"><span>Strong</span><span>Classic</span></div>
+              </div>
+            </div>
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&auto=format&fit=crop&q=80" alt="Cappuccino" />
+              <div class="menu-item-info">
+                <div class="menu-item-header">
+                  <h4>Cappuccino</h4><span class="price">₹220</span>
+                </div>
+                <p>Equal parts espresso, steamed milk, and velvety foam. Timeless Italian charm.</p>
+                <div class="item-tags"><span>Balanced</span><span>Creamy</span></div>
+              </div>
+            </div>
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1455267847942-f5fbbe527c8e?w=400&auto=format&fit=crop&q=80" alt="Flat White" />
+              <div class="menu-item-info">
+                <div class="menu-item-header">
+                  <h4>Flat White</h4><span class="price">₹240</span>
+                </div>
+                <p>Velvety microfoam over a double ristretto. The connoisseur's daily driver.</p>
+                <div class="item-tags"><span>Smooth</span><span>Intense</span></div>
+              </div>
+            </div>
+            <div class="menu-item menu-item--featured">
+              <div class="menu-featured-badge">★ Bestseller</div>
+              <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&auto=format&fit=crop&q=80" alt="Golden Hour Latte" />
+              <div class="menu-item-info">
+                <div class="menu-item-header">
+                  <h4>Golden Hour Latte</h4><span class="price">₹280</span>
+                </div>
+                <p>Oat milk, Ethiopian Yirgacheffe, hint of turmeric, topped with gold dust foam art.</p>
+                <div class="item-tags"><span>Signature</span><span>Floral</span></div>
+              </div>
+            </div>
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1519182245277-0e9e889e490b?w=400&auto=format&fit=crop&q=80" alt="Macchiato" />
+              <div class="menu-item-info">
+                <div class="menu-item-header">
+                  <h4>Caramel Macchiato</h4><span class="price">₹260</span>
+                </div>
+                <p>Vanilla-infused milk, espresso, and house-made salted caramel drizzle.</p>
+                <div class="item-tags"><span>Sweet</span><span>Indulgent</span></div>
+              </div>
+            </div>
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=400&auto=format&fit=crop&q=80" alt="Americano" />
+              <div class="menu-item-info">
+                <div class="menu-item-header">
+                  <h4>Americano</h4><span class="price">₹180</span>
+                </div>
+                <p>Double espresso stretched with hot water. Clean, strong, and uncompromising.</p>
+                <div class="item-tags"><span>Bold</span><span>Simple</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Brews -->
+        <div class="menu-category" id="tab-brews">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=400&auto=format&fit=crop&q=80" alt="Pour Over" />
+              <div class="menu-item-info">
+                <div class="menu-item-header">
+                  <h4>Pour Over</h4><span class="price">₹200</span>
+                </div>
+                <p>Slow-dripped through a paper filter. Bright, clean, and delicately aromatic.</p>
+                <div class="item-tags"><span>Light</span><span>Aromatic</span></div>
+              </div>
+            </div>
+            <div class="menu-item menu-item--featured">
+              <div class="menu-featured-badge">★ Chef's Pick</div>
+              <img src="https://images.unsplash.com/photo-1516743619420-154b70a65fea?w=400&auto=format&fit=crop&q=80" alt="French Press" />
+              <div class="menu-item-info">
+                <div class="menu-item-header">
+                  <h4>French Press</h4><span class="price">₹190</span>
+                </div>
+                <p>Full immersion brew. Heavy-bodied and rich with natural oils. Served tableside.</p>
+                <div class="item-tags"><span>Full Body</span><span>Rustic</span></div>
+              </div>
+            </div>
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1490818387583-1baba5e638af?w=400&auto=format&fit=crop&q=80" alt="Chemex" />
+              <div class="menu-item-info">
+                <div class="menu-item-header">
+                  <h4>Chemex</h4><span class="price">₹220</span>
+                </div>
+                <p>The most elegant brew method. Produces a strikingly clean, balanced cup.</p>
+                <div class="item-tags"><span>Clean</span><span>Elegant</span></div>
+              </div>
+            </div>
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400&auto=format&fit=crop&q=80" alt="Siphon" />
+              <div class="menu-item-info">
+                <div class="menu-item-header">
+                  <h4>Siphon Brew</h4><span class="price">₹320</span>
+                </div>
+                <p>Theatre and taste combined. Vacuum pressure brewing for a remarkably smooth result.</p>
+                <div class="item-tags"><span>Unique</span><span>Smooth</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pastries -->
+        <div class="menu-category" id="tab-pastries">
+          <div class="menu-grid">
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&auto=format&fit=crop&q=80" alt="Croissant" />
+              <div class="menu-item-info">
+                <div class="menu-item-header">
+                  <h4>Butter Croissant</h4><span class="price">₹120</span>
+                </div>
+                <p>Laminated with French butter, baked golden every morning. Flaky heaven.</p>
+                <div class="item-tags"><span>Baked Fresh</span><span>Classic</span></div>
+              </div>
+            </div>
+            <div class="menu-item menu-item--featured">
+              <div class="menu-featured-badge">★ Must Try</div>
+              <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400&auto=format&fit=crop&q=80" alt="Kouign Amann" />
+              <div class="menu-item-info">
+                <div class="menu-item-header">
+                  <h4>Kouign Amann</h4><span class="price">₹160</span>
+                </div>
+                <p>Caramelized, buttery Breton pastry. Crispy edges, pillowy center. Dangerously good.</p>
+                <div class="item-tags"><span>Caramel</span><span>Indulgent</span></div>
+              </div>
+            </div>
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400&auto=format&fit=crop&q=80" alt="Scone" />
+              <div class="menu-item-info">
+                <div class="menu-item-header">
+                  <h4>Cardamom Scone</h4><span class="price">₹140</span>
+                </div>
+                <p>Warmly spiced with cardamom and orange zest. Served with clotted cream.</p>
+                <div class="item-tags"><span>Spiced</span><span>Warming</span></div>
+              </div>
+            </div>
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&auto=format&fit=crop&q=80" alt="Tart" />
+              <div class="menu-item-info">
+                <div class="menu-item-header">
+                  <h4>Dark Choc Tart</h4><span class="price">₹180</span>
+                </div>
+                <p>70% Valrhona ganache in a buttery shell. Pairs perfectly with espresso.</p>
+                <div class="item-tags"><span>Rich</span><span>Decadent</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cold Drinks -->
+        <div class="menu-category" id="tab-cold">
+          <div class="menu-grid">
+            <div class="menu-item menu-item--featured">
+              <div class="menu-featured-badge">★ Summer Pick</div>
+              <img src="https://images.unsplash.com/photo-1568649929103-28ffbefaca1e?w=400&auto=format&fit=crop&q=80" alt="Cold Brew" />
+              <div class="menu-item-info">
+                <div class="menu-item-header">
+                  <h4>Midnight Cold Brew</h4><span class="price">₹220</span>
+                </div>
+                <p>20-hour steep, served over crystal ice. Smooth, low-acid, and deeply satisfying.</p>
+                <div class="item-tags"><span>Cold</span><span>Smooth</span></div>
+              </div>
+            </div>
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=400&auto=format&fit=crop&q=80" alt="Iced Latte" />
+              <div class="menu-item-info">
+                <div class="menu-item-header">
+                  <h4>Iced Oat Latte</h4><span class="price">₹260</span>
+                </div>
+                <p>Double shot over ice with house-made oat milk. Refreshing and creamy.</p>
+                <div class="item-tags"><span>Vegan</span><span>Creamy</span></div>
+              </div>
+            </div>
+            <div class="menu-item">
+              <img src="https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=400&auto=format&fit=crop&q=80" alt="Frappé" />
+              <div class="menu-item-info">
+                <div class="menu-item-header">
+                  <h4>Mocha Frappé</h4><span class="price">₹300</span>
+                </div>
+                <p>Blended espresso, dark chocolate, and whole milk. Topped with whipped cream.</p>
+                <div class="item-tags"><span>Blended</span><span>Chocolate</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== PAGE: CONTACT ===== -->
+  <main id="contact" class="page">
+
+    <section class="page-hero page-hero--contact">
+      <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1600&auto=format&fit=crop&q=80" alt="Coffee shop interior" />
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content">
+        <p class="hero-eyebrow">We'd Love to Hear From You</p>
+        <h1 class="hero-title">Get in <em>Touch</em></h1>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="container contact-layout">
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap">
+          <h2 class="section-title">Send Us a <em>Message</em></h2>
+          <p class="body-text">Questions, feedback, event bookings — we're all ears. We typically reply within 24 hours.</p>
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="fname" placeholder="Arjun" required />
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lname" placeholder="Sharma" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="arjun@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject">
+                <option value="">Select a topic...</option>
+                <option>General Enquiry</option>
+                <option>Event Booking</option>
+                <option>Wholesale / B2B</option>
+                <option>Feedback</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us what's on your mind..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message ↗</button>
+            <div class="form-success" id="formSuccess">
+              ✓ Thanks! We'll get back to you shortly.
+            </div>
+          </form>
+        </div>
+
+        <!-- Info Panel -->
+        <div class="contact-info">
+
+          <!-- Store Hours -->
+          <div class="info-card">
+            <h3>☕ Store Hours</h3>
+            <table class="hours-table">
+              <tr><td>Monday – Friday</td><td><strong>7:00 AM – 9:00 PM</strong></td></tr>
+              <tr><td>Saturday</td><td><strong>8:00 AM – 10:00 PM</strong></td></tr>
+              <tr><td>Sunday</td><td><strong>9:00 AM – 8:00 PM</strong></td></tr>
+            </table>
+          </div>
+
+          <!-- Address & Contact -->
+          <div class="info-card">
+            <h3>📍 Find Us</h3>
+            <p>42 New Street, Hauz Khas Village<br />New Delhi, 110016</p>
+            <p><a href="tel:+911234567890">+91 12345 67890</a></p>
+            <p><a href="mailto:hello@newstreetcoffee.in">hello@newstreetcoffee.in</a></p>
+          </div>
+
+          <!-- Map Placeholder -->
+          <div class="map-placeholder">
+            <div class="map-inner">
+              <div class="map-pin">📍</div>
+              <p><strong>New Street Coffee</strong></p>
+              <p>42 New Street, Hauz Khas</p>
+              <a href="https://maps.google.com" target="_blank" class="btn btn-outline btn-sm">Open in Maps →</a>
+            </div>
+            <!-- Decorative map grid -->
+            <div class="map-grid"></div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <div class="footer-logo">☕ New Street <em>Coffee</em></div>
+          <p>Artisan coffee roasted with care. Served with love. New Delhi's finest corner of calm since 2018.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.95C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#home" data-page="home">Home</a></li>
+            <li><a href="#about" data-page="about">About Us</a></li>
+            <li><a href="#menu" data-page="menu">Menu</a></li>
+            <li><a href="#contact" data-page="contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Hours -->
+        <div class="footer-links">
+          <h4>Hours</h4>
+          <ul>
+            <li>Mon – Fri: 7AM – 9PM</li>
+            <li>Saturday: 8AM – 10PM</li>
+            <li>Sunday: 9AM – 8PM</li>
+            <li>Public Holidays: 10AM – 6PM</li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-newsletter">
+          <h4>Stay Caffeinated</h4>
+          <p>New blends, seasonal specials, and community events — straight to your inbox.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="your@email.com" required />
+            <button type="submit">Subscribe</button>
+          </form>
+          <div class="newsletter-success" id="newsletterSuccess">✓ You're in! Check your inbox.</div>
+        </div>
+
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2024 New Street Coffee. All rights reserved.</p>
+        <p>Made with ☕ in New Delhi</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
